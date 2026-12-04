@@ -32,7 +32,3 @@ Na abordagem imperativa, comum no JavaScript puro, descrevemos passo a passo com
 No React, a abordagem é declarativa: descrevemos como a interface deve ser para determinado estado e quais dados cada componente recebe. Quando os dados mudam, o React calcula a atualização necessária e mantém a interface sincronizada, deixando a composição e a reutilização de componentes mais simples.
 
 O Virtual DOM é uma representação leve da interface em memória. Ao renderizar novamente, o React compara essa representação com a anterior (reconciliação) e aplica ao DOM real somente as mudanças necessárias, em vez de reconstruir manualmente toda a página. Isso reduz operações desnecessárias no DOM, que são mais custosas, e ajuda a manter a interface consistente; a otimização vem dessas atualizações direcionadas, não de o Virtual DOM ser sempre mais rápido em qualquer situação.
-
-## Repositório
-
-Publique este projeto em sua conta GitHub e adicione aqui o link do repositório.
